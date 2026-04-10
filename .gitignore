@@ -1,0 +1,21 @@
+# Build files
+/build/
+/bin/
+/Debug/
+/Release/
+
+# yap file
+info to remember.txt
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.dll
+
+# Others
+*.log

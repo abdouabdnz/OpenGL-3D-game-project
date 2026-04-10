@@ -1,0 +1,13 @@
+newmtl Material
+	map_Kd 96d47cc39297f47b45d6d7b3205feaa6.jpeg
+	
+newmtl Material.001
+	map_Kd Call27AA.jpeg
+	
+newmtl pabimento
+	map_Kd Call24.jpeg
+
+newmtl acera
+  map_Kd Co06b.jpeg
+  map_Ks Specular.png
+  map_bump ACERA_normal.png

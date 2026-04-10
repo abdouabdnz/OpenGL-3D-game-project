@@ -1,0 +1,25 @@
+# Blender 4.0.2 MTL File: 'None'
+# www.blender.org
+
+newmtl Material__30.001
+Ns 10.000005
+Ka 1.000000 1.000000 1.000000
+Kd 0.905900 0.972500 0.164700
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_kd tex/diffuse.jpg
+
+newmtl Material__32.001
+Ns 10.000005
+Ka 1.000000 1.000000 1.000000
+Kd 0.196100 0.011800 0.894100
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_kd tex/diffuse.jpg
+map_ke tex/emmisive.jpg
